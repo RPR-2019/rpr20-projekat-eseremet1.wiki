@@ -9,7 +9,7 @@
 
 ***
 
-3. Budući da sam aplikaciju zamislila tako da admin upravlja studentima i profesorima, njihovim dodavanjem, brisanjem, mijenjanem, te sličnim funkcionalnostima, profesore sam zamislila da mogu dodavati razne materijale (kako učitavati sa računara, tako i njihovo kreiranje kroz samu aplikaciju), zadaće i možda kvizove (još uvijek nisam sigurna kako bih to realizovala), dok studenti u aplikaciji nemaju neki prevelik izbor funkcionalnosti, osim uređivanja profila, pregleda materijala i slično. Da li imate neki prijedlog funkcionalnosti za studenta koje bi bile zanimljive, a vezane za moju temu?
+3. Budući da sam aplikaciju zamislila tako da admin upravlja studentima i profesorima, njihovim dodavanjem, brisanjem, mijenjanem, te sličnim funkcionalnostima, profesore sam zamislila da mogu dodavati razne materijale (kako učitavati sa računara, tako i njihovo kreiranje kroz samu aplikaciju), zadaće i možda kvizove (još uvijek nisam sigurna kako bih to realizirala), dok studenti u aplikaciji nemaju neki prevelik izbor funkcionalnosti, osim uređivanja profila, pregleda materijala i slično. Da li imate neki prijedlog funkcionalnosti za studenta koje bi bile zanimljive, a vezane za moju temu?
 
 ***
  
