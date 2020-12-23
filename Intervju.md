@@ -13,7 +13,7 @@
 
 ***
  
-4. Da li postoji još neka funkcionalnost koju bih mogla dodati za admina i profesora, budući da sam ja već bolje razmotrila ovu temu i uvijek mi se čini da bih trebala dodati još neke funkcionalnosti, ali ne znam šta bi to još bilo vezano za moju temu, a neophodno i podrazumijevano? Naprimjer, da li bi bilo bolje da admin upravlja i predmetima ili je dovoljno da imam neke fiksne predmete koji se ne mogu mijenjati?
+4. Da li postoji još neka funkcionalnost koju bih mogla dodati za admina i profesora, budući da sam ja već malo bolje razmotrila ovu temu i uvijek mi se čini da bih trebala dodati još neke funkcionalnosti, ali ne znam šta bi to još bilo vezano za moju temu, a neophodno i podrazumijevano? Naprimjer, da li bi bilo bolje da admin upravlja i predmetima ili je dovoljno da imam neke fiksne predmete koji se ne mogu mijenjati?
 
 ***
 
@@ -21,7 +21,11 @@
 
 ***
 
-6. Da li Vi imate neki zanimljiv prijedlog koji bi mogla iskoristiti u poboljšanju svega napisanog?
+6. Da li mi je uopće dobra zamisao na ovu temu ili je korisnik želio nešto sasvim drugačije, naprimjer nešto nevezano za određeni fakultet već općenito? Ako da, koja zamisao bi bila možda bolja?
+
+***
+
+7. Da li Vi imate neki zanimljiv prijedlog koji bih mogla iskoristiti u poboljšanju svega napisanog?
 
 ***
 
